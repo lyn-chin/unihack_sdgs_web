@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>大學生健康生存指南｜Unihack: Healthy Life 101</title>
+  <meta name="description" content="SDG 3 良好健康與福祉校園微改變計畫：不用推翻生活，每天 +1% 微照顧，陪外宿大學生無痛啟動校園生存模式。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav id="navbar" class="navbar container" aria-label="主導覽列">
+      <a href="#hero" class="nav-brand">
+        <svg class="brand-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false">
+          <path d="M17 8C8 10 5.9 16.17 3.82 21.34l1.89.66l.95-2.3c.48.17.98.3 1.34.3C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75C7 8 17 8 17 8Z" fill="currentColor"></path>
+        </svg>
+        <span>Unihack 101 生存指南</span>
+      </a>
+
+      <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="開啟或關閉導覽選單">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <ul id="nav-menu" class="nav-links">
+        <li><a href="#problem" class="nav-link">痛點現況</a></li>
+        <li><a href="#solution" class="nav-link">無痛解方</a></li>
+        <li><a href="#action" class="nav-link">生存任務</a></li>
+        <li><a href="#social-proof" class="nav-link">夥伴應援牆</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 模組 2：首頁旗艦橫幅 -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-badge">SDG 3 良好健康與福祉 ｜ 校園微改變計畫</span>
+          <h1 class="hero-title">不用推翻生活！每天 +1% 微照顧，無痛啟動校園生存模式。</h1>
+          <p class="hero-subtitle">今天已經很累了，我們不逼你早睡、也不需要大廚房。從超商的一顆水煮蛋與睡前少滑 10 分鐘手機開始，陪你用零罪惡感的方式奪回生活掌控權。</p>
+          <div class="hero-actions">
+            <a href="#quiz-card" class="btn btn-accent js-smooth-scroll">15 秒測出你的晨間慢活距離 ➔</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-poster-frame">
+            <img src="img/project/image.jpg" alt="大學生健康生存指南晨間慢活主視覺海報" class="hero-img">
+            <span class="poster-badge">+1% 生存任務卡</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 模組 3：三大痛點數據錨點 -->
+    <section id="problem" class="section problem-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">你不是不夠自律，只是生活太滿了</h2>
+          <p class="section-subtitle">真實數據告訴你，為什麼大學生總是陷入「想健康卻做不到」的無力感</p>
+        </div>
+
+        <div class="card-grid problem-grid">
+          <article class="data-card">
+            <span class="data-tag">心理壓力警訊</span>
+            <p class="data-metric">8 倍 / 11 人</p>
+            <p class="data-desc">青少年心理求助人數 5 年暴增 8 倍，平均每 11 位大學生就有 1 人正承受高度心理壓力。（資料來源：衛福部統計）</p>
+          </article>
+
+          <article class="data-card">
+            <span class="data-tag">理想與現實落差</span>
+            <p class="data-metric">85% vs 68%</p>
+            <p class="data-desc">85% 大學生嚮往健康慢活，卻有 68% 因外宿無廚房與熬夜趕報告，每週吃早餐不到 3 天。（資料來源：學術實證研究）</p>
+          </article>
+
+          <article class="data-card">
+            <span class="data-tag">隱形時間與金錢代價</span>
+            <p class="data-metric">20 hr / $1,800</p>
+            <p class="data-desc">每週平均消耗 20 小時深夜滑手機補償熬夜，每月多花 1,800 元買提神咖啡與高熱量宵夜。（資料來源：校園社群田野調查）</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 模組 4：三步驟無痛解方路徑 -->
+    <section id="solution" class="section solution-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">不需要大廚房，三步把「理想慢活」搬進外宿套房</h2>
+        </div>
+
+        <!-- 15 秒晨間慢活距離快篩互動卡 -->
+        <article id="quiz-card" class="quiz-card" aria-labelledby="quiz-heading">
+          <div class="quiz-header">
+            <span class="quiz-pill">15 秒快篩互動</span>
+            <h3 id="quiz-heading" class="quiz-title">15 秒晨間慢活距離快篩</h3>
+            <p class="quiz-intro">憑直覺點選現在最真實的狀態，不打分數、只給剛剛好的陪伴建議：</p>
+          </div>
+
+          <form id="quiz-form" class="quiz-form">
+            <fieldset class="quiz-question">
+              <legend class="quiz-legend">1. 今天早上醒來時，你的第一件事通常是？</legend>
+              <div class="quiz-options">
+                <label class="quiz-option">
+                  <input type="radio" name="q1" value="1">
+                  <span>再按 3 次貪睡鬧鐘，滑手機看有沒有停課通知</span>
+                </label>
+                <label class="quiz-option">
+                  <input type="radio" name="q1" value="2">
+                  <span>在床上發呆 5 分鐘，思考人生與早八的意義</span>
+                </label>
+                <label class="quiz-option">
+                  <input type="radio" name="q1" value="3">
+                  <span>起身喝一口水，至少成功離開被窩了</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="quiz-question">
+              <legend class="quiz-legend">2. 走進學校附近超商買早餐時，你通常的狀態是？</legend>
+              <div class="quiz-options">
+                <label class="quiz-option">
+                  <input type="radio" name="q2" value="1">
+                  <span>只來得及抓一杯大冰美或含糖飲料就衝去上課</span>
+                </label>
+                <label class="quiz-option">
+                  <input type="radio" name="q2" value="2">
+                  <span>站在冰櫃前選擇障礙 3 分鐘，最後隨便拿了麵包</span>
+                </label>
+                <label class="quiz-option">
+                  <input type="radio" name="q2" value="3">
+                  <span>快速拿了茶葉蛋與無糖豆漿，50 元光速結帳</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="quiz-question">
+              <legend class="quiz-legend">3. 昨晚睡前最後 15 分鐘，你的手機螢幕正在做什麼？</legend>
+              <div class="quiz-options">
+                <label class="quiz-option">
+                  <input type="radio" name="q3" value="1">
+                  <span>報復性刷短影音，回過神已經凌晨兩點半</span>
+                </label>
+                <label class="quiz-option">
+                  <input type="radio" name="q3" value="2">
+                  <span>一邊焦慮明天報告，一邊漫無目的滑限時動態</span>
+                </label>
+                <label class="quiz-option">
+                  <input type="radio" name="q3" value="3">
+                  <span>有意識地把螢幕放遠一點，準備放過自己去睡覺</span>
+                </label>
+              </div>
+            </fieldset>
+          </form>
+
+          <p id="quiz-progress" class="quiz-progress" aria-live="polite">目前作答進度：0 / 3 題</p>
+
+          <div id="quiz-result" class="quiz-result is-hidden" aria-live="polite">
+            <h4 id="quiz-result-title" class="quiz-result-title"></h4>
+            <p id="quiz-result-desc" class="quiz-result-desc"></p>
+            <div class="quiz-result-actions">
+              <a href="#action" class="btn btn-primary js-smooth-scroll">立刻領取我的 +1% 生存任務卡</a>
+              <button type="button" id="quiz-reset-btn" class="btn btn-outline">重新測驗一次</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 三步驟卡片 -->
+        <div class="card-grid solution-grid">
+          <article class="step-card">
+            <span class="step-number">Step 1</span>
+            <h3 class="step-title">零罪惡微測驗</h3>
+            <p class="step-desc">不打分數、不道德說教，15 秒診斷你的爆肝疲憊指數，找回情緒出口。</p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-number">Step 2</span>
+            <h3 class="step-title">超商 50 元原型配方</h3>
+            <p class="step-desc">免開火複製海報裡的原型食物營養！「茶葉蛋 + 無糖豆漿 + 香蕉」輕鬆搞定早餐。</p>
+            <button type="button" id="copy-grocery-btn" class="btn btn-secondary">一鍵複製超商 50 元採買清單</button>
+          </article>
+
+          <article class="step-card">
+            <span class="step-number">Step 3</span>
+            <h3 class="step-title">每日 +1% 微任務</h3>
+            <p class="step-desc">從「睡前少滑 10 分鐘手機」或「多喝 300cc 溫水」開始，累積微小掌控感。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 模組 5：Persona 專屬行動轉換區 -->
+    <section id="action" class="section action-section">
+      <div class="container">
+        <div class="action-wrapper">
+          <div class="section-header">
+            <h2 class="section-title">領取你的《7 天無痛校園健康生存任務卡》</h2>
+            <p class="section-subtitle">不用填寫繁瑣個資，選一件「明天絕對做得到的小事」，點亮你的專屬生存徽章！</p>
+          </div>
+
+          <form id="pledge-form" class="pledge-form" novalidate>
+            <div class="form-group">
+              <label for="pledge-nickname" class="form-label">你的校園暱稱 <span class="required-mark">*</span></label>
+              <input type="text" id="pledge-nickname" name="nickname" class="form-input" placeholder="例如：早八求生大二生" maxlength="30" required>
+            </div>
+
+            <fieldset class="form-group">
+              <legend class="form-label">勾選你想啟動的 +1% 微任務（可複選）<span class="required-mark">*</span></legend>
+              <div class="checkbox-list">
+                <label class="checkbox-item">
+                  <input type="checkbox" name="micro-task" value="明天早上在超商選一份原型食物（茶葉蛋 / 無糖豆漿 / 地瓜）">
+                  <span>明天早上在超商選一份原型食物（茶葉蛋 / 無糖豆漿 / 地瓜）</span>
+                </label>
+                <label class="checkbox-item">
+                  <input type="checkbox" name="micro-task" value="今晚睡前少滑 10 分鐘手機，放空深呼吸">
+                  <span>今晚睡前少滑 10 分鐘手機，放空深呼吸</span>
+                </label>
+                <label class="checkbox-item">
+                  <input type="checkbox" name="micro-task" value="今天多喝 300cc 溫水，替疲憊的大腦補水">
+                  <span>今天多喝 300cc 溫水，替疲憊的大腦補水</span>
+                </label>
+                <label class="checkbox-item">
+                  <input type="checkbox" name="micro-task" value="在書桌前放一盆小植物或整理出一塊小角落">
+                  <span>在書桌前放一盆小植物或整理出一塊小角落</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="form-group">
+              <label for="pledge-note" class="form-label">簡短給自己的一句鼓勵（選填）</label>
+              <input type="text" id="pledge-note" name="encouragement" class="form-input" placeholder="例如：今天能準時把作業交出去就已經很棒了！" maxlength="100">
+            </div>
+
+            <p id="pledge-error" class="form-error is-hidden" role="alert"></p>
+
+            <button type="submit" class="btn btn-accent btn-submit">啟動我的 +1% 無痛生存模式</button>
+          </form>
+
+          <div id="pledge-success" class="pledge-success is-hidden" aria-live="polite">
+            <div class="success-badge">✓ +1% 生存徽章已點亮</div>
+            <h3 class="success-title">恭喜解鎖你的 +1% 生存徽章！</h3>
+            <p id="success-summary" class="success-summary"></p>
+            <ul id="success-tasks" class="success-tasks"></ul>
+            <p id="success-note" class="success-note is-hidden"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 模組 6：社會認同應援牆 -->
+    <section id="social-proof" class="section social-proof-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">已有 <span id="pledge-counter" class="pledge-counter">1248</span> 位同學啟動無痛生存模式</h2>
+        </div>
+
+        <div id="pledge-wall" class="card-grid proof-grid">
+          <article class="proof-card">
+            <h3 class="proof-author">外宿無廚房小宇（大二）</h3>
+            <p class="proof-quote">「本來以為健康生活一定要自己煮，今天照著超商配方買了豆漿配茶葉蛋，省錢又有精神！」</p>
+          </article>
+
+          <article class="proof-card">
+            <h3 class="proof-author">趕論文研究生阿哲（碩一）</h3>
+            <p class="proof-quote">「不再逼自己 11 點睡覺後，焦慮感少很多，今天成功達成睡前少滑 15 分鐘手機！」</p>
+          </article>
+
+          <article class="proof-card">
+            <h3 class="proof-author">晚班打工族小蓁（大三）</h3>
+            <p class="proof-quote">「在書桌放了一盆小多肉，每天早上喝一杯溫水，感覺自己真的有在好好照顧自己。」</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 模組 7：頁尾透明揭露與版權聲明 -->
+  <footer id="footer" class="site-footer">
+    <div class="container footer-inner">
+      <div class="synthid-disclosure">
+        <h2 class="disclosure-title">負責任 AI 與內容透明揭露聲明（Responsible AI Disclosure）</h2>
+        <p class="disclosure-text">本網站主視覺插畫由 Google Imagen 3 生成並內嵌 SynthID 數位浮水印；前端網頁架構與互動文案由 Gemini 協作輔助開發，所有健康數據錨點皆經衛生福利部公開統計與學術實證文獻人工查核，無醫療診斷替代意圖。</p>
+      </div>
+      <p class="copyright">© 2026 數位內容設計課程 第 13 組《大學生健康生存指南（Unihack: Healthy Life 101）》專題團隊｜SDG 3 良好健康與福祉教育推廣使用</p>
+    </div>
+  </footer>
+</body>
+</html>
